@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NidexFlow CRM</title>
+<meta name="claude:search" content="CRM web para uma agência de gestão de tráfego pago: pipeline visual de vendas em colunas, cadastro de leads e clientes, onboarding, plataformas de anúncios, resultados de campanhas, tarefas com calendário e relatórios. Interface em português de Portugal, valores em euros, simples e adaptada a computador e telemóvel. Semelhante a ferramentas de pipeline de vendas e gestão de clientes.">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <aside id="side">
+    <div class="brand"><img class="logo-l" src="logo.png" alt="NidexFlow" width="560" height="177"><img class="logo-d" src="logo-dark.png" alt="NidexFlow" width="560" height="177"><small>CRM de tráfego pago</small></div>
+    <nav id="nav"></nav>
+    <div class="side-foot" id="sidefoot"></div>
+  </aside>
+  <div id="main">
+    <header id="top">
+      <span class="mlogo"><img class="logo-l" src="logo.png" alt="NidexFlow" width="560" height="177"><img class="logo-d" src="logo-dark.png" alt="NidexFlow" width="560" height="177"></span><h1 id="title">A carregar…</h1>
+      <div class="top-r">
+        <button class="ib" id="bell" data-a="bell" aria-label="Lembretes e tarefas atrasadas"><svg viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 20a2 2 0 0 0 4 0"/></svg><span id="bellN"></span></button>
+        <button class="btn pri" id="quick" data-a="quick">+ Novo</button>
+      </div>
+    </header>
+    <div id="banner"></div>
+    <section id="view"><p class="muted pad">A carregar o CRM…</p></section>
+  </div>
+  <nav id="bottom"></nav>
+</div>
+<div id="drawer" hidden><div class="dr-bg" data-a="closeDrawer"></div><div class="dr" role="dialog" aria-modal="true"><div id="drBody"></div></div></div>
+<div id="modal" hidden><div class="md-bg"></div><div class="md" role="dialog" aria-modal="true"><div id="mdBody"></div></div></div>
+<div id="toasts" aria-live="polite"></div>
+<script src="core.js"></script>
+<script src="views.js"></script>
+<script src="details.js"></script>
+</body>
+</html>
